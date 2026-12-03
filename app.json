@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "React Native in the Age of AI",
+    "slug": "react-native-ai-course",
+    "version": "1.0.0",
+    "scheme": "rnaicourse",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2c46f081-3297-4749-8caf-9787f0c843a5"
+      }
+    }
+  }
+}

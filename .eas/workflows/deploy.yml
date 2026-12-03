@@ -1,0 +1,26 @@
+# Deploys the website to production on every push to main.
+# A custom job, not the pre-packaged deploy job, because `bun run build` also
+# writes the Markdown pages and llms.txt after `expo export`.
+name: Deploy website
+
+on:
+  push:
+    branches: ['main']
+
+concurrency:
+  group: deploy-website
+
+defaults:
+  tools:
+    bun: '1.4.2'
+
+jobs:
+  deploy:
+    name: Build and deploy to production
+    steps:
+      - uses: eas/checkout
+      - uses: eas/install_node_modules
+      - name: Build the site
+        run: bun run build
+      - name: Deploy to production
+        run: npx -y eas-cli@latest deploy --prod --non-interactive

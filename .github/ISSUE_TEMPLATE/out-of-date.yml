@@ -1,0 +1,24 @@
+name: Content out of date
+description: A tool, command, or API on a page has changed since it was written.
+labels: [out of date]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The link to the page, with the heading if you can.
+      placeholder: https://react-native-ai-course.expo.app/your-ai-setup
+    validations:
+      required: true
+  - type: textarea
+    id: what-changed
+    attributes:
+      label: What changed
+      description: What the page says, and what is true now.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the docs, changelog, or release that shows the change.

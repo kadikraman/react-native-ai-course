@@ -1,0 +1,18 @@
+name: Something is unclear
+description: A part of a page did not make sense, or left out a step.
+labels: [clarification]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The link to the page, with the heading if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: unclear
+    attributes:
+      label: What is unclear
+      description: Quote the sentence or step, and say what you expected to find.
+    validations:
+      required: true
